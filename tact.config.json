@@ -7,7 +7,7 @@
       "mode": "full",
       "options": {
         "external": false,
-        "debug": false,
+        "debug": true,
         "ipfsAbiGetter": false,
         "interfacesGetter": false,
         "experimental": {
@@ -52,7 +52,7 @@
       "mode": "full",
       "options": {
         "external": false,
-        "debug": false,
+        "debug": true,
         "ipfsAbiGetter": false,
         "interfacesGetter": false,
         "experimental": {
@@ -67,7 +67,22 @@
       "mode": "full",
       "options": {
         "external": false,
-        "debug": false,
+        "debug": true,
+        "ipfsAbiGetter": false,
+        "interfacesGetter": false,
+        "experimental": {
+          "inline": true
+        }
+      }
+    },
+    {
+      "name": "solution5",
+      "path": "./problem5/solution5.tact",
+      "output": "./output",
+      "mode": "full",
+      "options": {
+        "external": false,
+        "debug": true,
         "ipfsAbiGetter": false,
         "interfacesGetter": false,
         "experimental": {
